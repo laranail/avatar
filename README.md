@@ -102,7 +102,7 @@ candidates for `v0.2` — all of them additions at one seam or the other, touchi
 ## Contributing & security
 
 Issues and PRs are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md). Report vulnerabilities per
-[SECURITY.md](SECURITY.md) (opensource@simtabi.com); participation follows the
+[SECURITY.md](SECURITY.md) (security@simtabi.com); participation follows the
 [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ## License
